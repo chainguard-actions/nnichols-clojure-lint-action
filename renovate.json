@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "labels": ["dependencies"],
+  "assigneesFromCodeOwners": true,
+  "branchPrefix": "dependencies/",
+  "commitBodyTable": true,
+  "configMigration": true,
+  "configWarningReuseIssue": false,
+  "reviewersFromCodeOwners": true,
+  "schedule": ["after 11am and before 8pm every weekday"],
+  "timezone": "America/Chicago"
+}
